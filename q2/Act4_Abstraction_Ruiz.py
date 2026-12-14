@@ -34,4 +34,4 @@ temp_sensor = TempSensor()
 ph_sensor.get_reading()
 temp_sensor.get_reading()
 
-#my_sensor = Sensor()
+#my_sensor = Sensor()i
